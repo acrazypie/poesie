@@ -17,6 +17,7 @@ Il codice del sito segue lo stesso avviso. Font: Syne e DM Mono, licenza SIL OFL
    ```
    ---
    titolo: Titolo della poesia
+   nota: Testo facoltativo, in corsivo sotto le date
    scritta: 2025-07-20
    pubblicata: 2026-11-19
    ---
@@ -28,6 +29,8 @@ Il codice del sito segue lo stesso avviso. Font: Syne e DM Mono, licenza SIL OFL
    ```
 
    `scritta` è la data di stesura, `pubblicata` quella di uscita sul sito (`AAAA-MM-GG`, oppure `AAAA-MM` o `AAAA`). Compaiono entrambe sulla pagina e nei dati strutturati (`dateCreated`, `datePublished`), utili come prova d'autore.
+
+   `nota` è facoltativa: se presente, compare in corsivo grigio sotto le date, prima del testo (es. "Lettera di risposta a …").
 
 2. Aggiungi il nome del file, senza `.md`, in `poesie.json`, nel punto dell'indice in cui deve comparire (dalla più vecchia alla più recente: la prima è la numero 01).
 
