@@ -432,3 +432,6 @@ main {
 /* firma e date, una per riga */
 .poem__meta { display: flex; flex-direction: column; gap: 0.15rem; line-height: 1.6; }
 .poem__meta span { color: var(--text); }
+
+/* nota di una poesia (es. di risposta ad altra), in corsivo e grigia come le date */
+.poem__nota { margin-top: 1.1rem; font-style: italic; font-size: 0.9rem; line-height: 1.6; color: var(--mid); }

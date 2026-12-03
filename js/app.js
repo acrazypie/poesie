@@ -12,6 +12,7 @@
      *   titolo: Il titolo
      *   scritta: 2025-07-20      (quando è stata scritta)
      *   pubblicata: 2026-11-19   (quando è uscita sul sito)
+     *   nota: ...                (facoltativa: in corsivo sotto le date)
      *   ---
      * e sotto il testo, così come va letto.
      */
@@ -39,6 +40,7 @@
             titolo,
             scritta: meta.scritta || meta.data || "",
             pubblicata: meta.pubblicata || "",
+            nota: meta.nota || "",
             strofe,
             primo: strofe[0].split("\n")[0].trim(),
             cerca: fold(titolo + " " + raw),
@@ -153,6 +155,8 @@
         };
         date("poem-written", p.scritta, "scritta il");
         date("poem-published", p.pubblicata, "pubblicata il");
+        $("poem-nota").hidden = !p.nota;
+        $("poem-nota").textContent = p.nota;
 
         $("poem-text").replaceChildren(
             ...p.strofe.map((s) => {
